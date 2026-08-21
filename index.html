@@ -1,0 +1,942 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Sadaf Javed — MERN Stack Developer & Software Engineering student at UET Taxila. Portfolio featuring full-stack web apps and Python automation projects.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#ffffff">
+
+  <title>Sadaf Javed — MERN Stack Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  >
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  >
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <div class="nav__backdrop" id="nav-backdrop"></div>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+
+      <a href="#home" class="nav__logo">
+        Sadaf<span>.dev</span>
+      </a>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+
+          <li>
+            <a href="#home" class="nav__link active-link">Home</a>
+          </li>
+
+          <li>
+            <a href="#skills" class="nav__link">Skills</a>
+          </li>
+
+          <li>
+            <a href="#work" class="nav__link">Projects</a>
+          </li>
+
+          <li>
+            <a href="#education" class="nav__link">Education</a>
+          </li>
+
+          <li>
+            <a href="#contact" class="nav__contact">Contact me</a>
+          </li>
+
+        </ul>
+
+        <button
+          class="nav__close"
+          id="nav-close"
+          aria-label="Close menu"
+        >
+          <i class="ri-close-large-line"></i>
+        </button>
+      </div>
+
+      <button
+        class="nav__toggle"
+        id="nav-toggle"
+        aria-label="Open menu"
+      >
+        <i class="ri-menu-line"></i>
+      </button>
+
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- ==================== HOME ==================== -->
+    <section class="home section" id="home">
+
+      <div class="container">
+
+        <div class="hero">
+
+          <div class="hero__content">
+
+            <p class="eyebrow">
+              Software Engineering Student · UET Taxila
+            </p>
+
+            <h1>
+              Hi, I'm <span>Sadaf Javed</span>
+            </h1>
+
+            <p class="hero__role">
+              <span class="dot"></span>
+              MERN Stack Developer &amp; Python Automation Enthusiast
+            </p>
+
+            <p class="hero__description">
+              I design and build full-stack web applications with the MERN stack,
+              and write Python tools that automate repetitive work. Currently
+              sharpening my engineering fundamentals one real project at a time.
+            </p>
+
+            <div class="hero__actions">
+
+              <a href="#work" class="button">
+                View My Work
+                <i class="ri-arrow-right-line"></i>
+              </a>
+
+              <a href="#contact" class="button button--ghost">
+                Let's Talk
+                <i class="ri-chat-3-line"></i>
+              </a>
+
+            </div>
+
+            <div class="socials">
+
+              <a
+                href="https://www.linkedin.com/in/sadaf-javed/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+              >
+                <i class="ri-linkedin-fill"></i>
+              </a>
+
+              <a
+                href="https://github.com/Sadafhssc"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+              >
+                <i class="ri-github-fill"></i>
+              </a>
+
+              <a
+                href="mailto:sadafhssc234a@gmail.com"
+                aria-label="Email"
+              >
+                <i class="ri-mail-line"></i>
+              </a>
+
+            </div>
+
+          </div>
+
+
+          <div class="hero__visual">
+
+            <div class="hero__badge hero__badge--one">
+              <i class="ri-code-s-slash-line"></i>
+              <span>Clean Code</span>
+            </div>
+
+            <div class="hero__badge hero__badge--two">
+              <i class="ri-stack-line"></i>
+              <span>MERN Stack</span>
+            </div>
+
+            <div class="code-window">
+
+              <div class="code-window__bar">
+
+                <span class="code-window__dot"></span>
+                <span class="code-window__dot"></span>
+                <span class="code-window__dot"></span>
+
+                <span class="code-window__title">
+                  about-sadaf.js
+                </span>
+
+              </div>
+
+              <div
+                class="code-window__body"
+                id="typewriter"
+              ></div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <div class="facts reveal">
+
+          <div class="facts__item">
+            <div class="facts__num">28+</div>
+            <div class="facts__label">GitHub Repos</div>
+          </div>
+
+          <div class="facts__item">
+            <div class="facts__num">MERN</div>
+            <div class="facts__label">Primary Stack</div>
+          </div>
+
+          <div class="facts__item">
+            <div class="facts__num">Python</div>
+            <div class="facts__label">Automation &amp; Scraping</div>
+          </div>
+
+          <div class="facts__item">
+            <div class="facts__num">UET</div>
+            <div class="facts__label">Taxila, Pakistan</div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==================== SKILLS ==================== -->
+    <section class="skills section section--alt" id="skills">
+
+      <div class="container">
+
+        <div class="section__heading reveal">
+
+          <p class="eyebrow">My Toolkit</p>
+
+          <h2>
+            Skills &amp; <span>Technologies</span>
+          </h2>
+
+          <p>
+            The languages, frameworks and tools I use to turn ideas into
+            working, practical software.
+          </p>
+
+        </div>
+
+
+        <div class="skills__groups">
+
+          <!-- Languages -->
+          <div>
+
+            <p class="skills__group-label">
+              Languages
+            </p>
+
+            <div class="skills__grid reveal reveal-stagger">
+
+              <article class="skill__card" style="--i:0">
+                <i class="ri-javascript-fill"></i>
+                <h3>JavaScript</h3>
+                <p>ES6+, async patterns</p>
+              </article>
+
+              <article class="skill__card" style="--i:1">
+                <i class="ri-terminal-box-line"></i>
+                <h3>Python</h3>
+                <p>Scripting &amp; automation</p>
+              </article>
+
+              <article class="skill__card" style="--i:2">
+                <i class="ri-html5-fill"></i>
+                <h3>HTML5</h3>
+                <p>Semantic markup</p>
+              </article>
+
+              <article class="skill__card" style="--i:3">
+                <i class="ri-css3-fill"></i>
+                <h3>CSS3</h3>
+                <p>Responsive layouts</p>
+              </article>
+
+            </div>
+
+          </div>
+
+
+          <!-- Web Development -->
+          <div>
+
+            <p class="skills__group-label">
+              Web Development
+            </p>
+
+            <div class="skills__grid reveal reveal-stagger">
+
+              <article class="skill__card" style="--i:0">
+                <i class="ri-reactjs-line"></i>
+                <h3>React.js</h3>
+                <p>Component architecture</p>
+              </article>
+
+              <article class="skill__card" style="--i:1">
+                <i class="ri-nodejs-line"></i>
+                <h3>Node.js</h3>
+                <p>Server-side JS</p>
+              </article>
+
+              <article class="skill__card" style="--i:2">
+                <i class="ri-server-line"></i>
+                <h3>Express.js</h3>
+                <p>REST APIs</p>
+              </article>
+
+              <article class="skill__card" style="--i:3">
+                <i class="ri-bootstrap-fill"></i>
+                <h3>Bootstrap</h3>
+                <p>Rapid UI building</p>
+              </article>
+
+            </div>
+
+          </div>
+
+
+          <!-- Databases & Tools -->
+          <div>
+
+            <p class="skills__group-label">
+              Databases &amp; Tools
+            </p>
+
+            <div class="skills__grid reveal reveal-stagger">
+
+              <article class="skill__card" style="--i:0">
+                <i class="ri-database-2-line"></i>
+                <h3>MongoDB</h3>
+                <p>NoSQL data modeling</p>
+              </article>
+
+              <article class="skill__card" style="--i:1">
+                <i class="ri-database-line"></i>
+                <h3>SQL</h3>
+                <p>Relational databases</p>
+              </article>
+
+              <article class="skill__card" style="--i:2">
+                <i class="ri-git-branch-line"></i>
+                <h3>Git &amp; GitHub</h3>
+                <p>Version control</p>
+              </article>
+
+              <article class="skill__card" style="--i:3">
+                <i class="ri-global-line"></i>
+                <h3>Web Scraping</h3>
+                <p>Data collection</p>
+              </article>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==================== PROJECTS ==================== -->
+    <section class="work section" id="work">
+
+      <div class="container">
+
+        <div class="section__heading reveal">
+
+          <p class="eyebrow">Selected Work</p>
+
+          <h2>
+            Featured <span>Projects</span>
+          </h2>
+
+          <p>
+            A mix of full-stack applications and Python automation tools —
+            built to solve real, practical problems.
+          </p>
+
+        </div>
+
+
+        <div class="projects__grid reveal reveal-stagger">
+
+
+          <!-- PROJECT 1 -->
+          <article class="project__card" style="--i:0">
+
+            <div class="project__image">
+              <img
+                src="assets/project1.png"
+                alt="Savora — Food Ordering Platform"
+              >
+              <span>MERN</span>
+            </div>
+
+            <div class="project__body">
+
+              <p class="project__type">
+                Full-Stack Web App
+              </p>
+
+              <h3>
+                Savora — Food Ordering Platform
+              </h3>
+
+              <p>
+                A responsive food ordering experience with a React frontend
+                and a Node.js / Express backend, including authentication,
+                a cart flow and an admin workflow backed by MongoDB.
+              </p>
+
+              <div class="project__tags">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">MongoDB</span>
+              </div>
+
+              <div class="project__buttons">
+
+                <a
+                  class="button button--small"
+                  href="https://savora-orpin.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Live Demo
+                  <i class="ri-external-link-line"></i>
+                </a>
+
+                <a
+                  class="button button--small button--outline"
+                  href="https://github.com/Sadafhssc/Savora"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub
+                  <i class="ri-github-line"></i>
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+          <!-- PROJECT 2 -->
+          <article class="project__card" style="--i:1">
+
+            <div class="project__image">
+              <img
+                src="assets/project2.png"
+                alt="Quick Blog — AI-Powered Blog App"
+              >
+              <span>AI · MERN</span>
+            </div>
+
+            <div class="project__body">
+
+              <p class="project__type">
+                Full-Stack Blog Platform
+              </p>
+
+              <h3>
+                Quick Blog — AI-Powered Blog App
+              </h3>
+
+              <p>
+                A full-stack blogging platform with a dedicated admin
+                dashboard, built on React, Node.js, Express and MongoDB,
+                with Gemini-powered content features and ImageKit for media.
+              </p>
+
+              <div class="project__tags">
+                <span class="tag">React</span>
+                <span class="tag">Express</span>
+                <span class="tag">Gemini API</span>
+              </div>
+
+              <div class="project__buttons">
+                <a class="button button--small" href="https://savora-orpin.vercel.app/" target="_blank" rel="noopener noreferrer" > Live Demo <i class="ri-external-link-line"></i> </a>
+                <a
+                  class="button button--small button--outline"
+                  href="https://github.com/Sadafhssc/quick_blog"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub
+                  <i class="ri-github-line"></i>
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+          <!-- PROJECT 3 -->
+          <article class="project__card" style="--i:2">
+
+            <div class="project__image project__image--teal">
+              <i class="ri-file-list-3-line"></i>
+              <span>Python</span>
+            </div>
+
+            <div class="project__body">
+
+              <p class="project__type">
+                Automation Script
+              </p>
+
+              <h3>
+                Data Entry Automation
+              </h3>
+
+              <p>
+                A Python-based automation project that eliminates repetitive
+                data-entry work, built while exploring practical scripting
+                workflows and file handling.
+              </p>
+
+              <div class="project__tags">
+                <span class="tag">Python</span>
+                <span class="tag">Automation</span>
+              </div>
+
+              <div class="project__buttons">
+
+                <a
+                  class="button button--small button--outline"
+                  href="https://github.com/Sadafhssc/data_entry_automation_project"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub
+                  <i class="ri-github-line"></i>
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+          <!-- PROJECT 4 -->
+          <article class="project__card" style="--i:3">
+
+            <div class="project__image project__image--amber">
+              <i class="ri-line-chart-line"></i>
+              <span>Python</span>
+            </div>
+
+            <div class="project__body">
+
+              <p class="project__type">
+                Automation &amp; APIs
+              </p>
+
+              <h3>
+                Tesla Stock Alert
+              </h3>
+
+              <p>
+                A Python automation tool that monitors Tesla stock data
+                and sends notifications when predefined price conditions
+                are met — built around live APIs.
+              </p>
+
+              <div class="project__tags">
+                <span class="tag">Python</span>
+                <span class="tag">APIs</span>
+              </div>
+
+              <div class="project__buttons">
+
+                <a
+                  class="button button--small button--outline"
+                  href="https://github.com/Sadafhssc/tesla_stock_alert-python-"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub
+                  <i class="ri-github-line"></i>
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+        </div>
+
+
+        <div class="projects__more reveal">
+
+          <a
+            href="https://github.com/Sadafhssc?tab=repositories"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="button button--ghost"
+          >
+            See all repositories
+            <i class="ri-arrow-right-up-line"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==================== EDUCATION ==================== -->
+    <section class="education section section--alt" id="education">
+
+      <div class="container">
+
+        <div class="section__heading reveal">
+
+          <p class="eyebrow">My Journey</p>
+
+          <h2>
+            Education &amp; <span>Learning</span>
+          </h2>
+
+          <p>
+            Formal study paired with continuous, hands-on learning
+            through real projects.
+          </p>
+
+        </div>
+
+
+        <div class="timeline reveal">
+
+          <article class="timeline__item">
+
+            <div class="timeline__dot"></div>
+
+            <div class="timeline__content">
+
+              <span>2023 — Present</span>
+
+              <h3>
+                BS Software Engineering
+              </h3>
+
+              <h4>
+                University of Engineering and Technology (UET), Taxila
+              </h4>
+
+              <p>
+                Studying software engineering with a focus on full-stack
+                web development, software design principles and modern
+                application architecture.
+              </p>
+
+            </div>
+
+          </article>
+
+
+          <article class="timeline__item">
+
+            <div class="timeline__dot"></div>
+
+            <div class="timeline__content">
+
+              <span>Continuous Learning</span>
+
+              <h3>
+                MERN Stack Development &amp; Automation Practice
+              </h3>
+
+              <h4>
+                Self-Directed · Real-World Projects
+              </h4>
+
+              <p>
+                Building production-style projects to strengthen React,
+                Node.js, Express and MongoDB skills, alongside Python
+                automation and web scraping.
+              </p>
+
+            </div>
+
+          </article>
+
+        </div>
+
+
+        <div class="learning reveal">
+
+          <h3>
+            Currently sharpening
+          </h3>
+
+          <ul class="learning__list">
+            <li>Advanced MERN Stack</li>
+            <li>REST API Design</li>
+            <li>MongoDB &amp; SQL Design</li>
+            <li>Web Scraping</li>
+            <li>Application Architecture</li>
+            <li>Testing &amp; Debugging</li>
+            <li>Deployment Workflows</li>
+          </ul>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="contact section" id="contact">
+
+      <div class="container contact__wrapper">
+
+        <div class="contact__intro reveal">
+
+          <p class="eyebrow">
+            Get In Touch
+          </p>
+
+          <h2>
+            Let's build something <span>great.</span>
+          </h2>
+
+          <p>
+            Have a project, collaboration idea or opportunity in mind?
+            Send a message and I'll get back to you as soon as I can.
+          </p>
+
+
+          <div class="contact__details">
+
+            <a href="mailto:sadaf.javed.dev@gmail.com">
+              <i class="ri-mail-line"></i>
+              <span>sadafhssc234a@gmail.com</span>
+            </a>
+
+            <a
+              href="https://github.com/Sadafhssc"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="ri-github-line"></i>
+              <span>github.com/Sadafhssc</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/sadaf-javed/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="ri-linkedin-fill"></i>
+              <span>linkedin.com/in/sadaf-javed</span>
+            </a>
+
+          </div>
+
+        </div>
+
+
+        <form
+          class="contact__form reveal"
+          id="contact-form"
+        >
+
+          <div class="form__row">
+
+            <div class="form__group">
+
+              <label for="name">
+                Name
+              </label>
+
+              <input
+                id="name"
+                name="name"
+                type="text"
+                placeholder="Your name"
+                required
+              >
+
+            </div>
+
+
+            <div class="form__group">
+
+              <label for="email">
+                Email
+              </label>
+
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="your@email.com"
+                required
+              >
+
+            </div>
+
+          </div>
+
+
+          <div class="form__group">
+
+            <label for="subject">
+              Subject
+            </label>
+
+            <input
+              id="subject"
+              name="subject"
+              type="text"
+              placeholder="How can I help?"
+              required
+            >
+
+          </div>
+
+
+          <div class="form__group">
+
+            <label for="message">
+              Message
+            </label>
+
+            <textarea
+              id="message"
+              name="message"
+              rows="6"
+              placeholder="Tell me about your project..."
+              required
+            ></textarea>
+
+          </div>
+
+
+          <button
+            class="button"
+            type="submit"
+          >
+            Send Message
+            <i class="ri-send-plane-line"></i>
+          </button>
+
+          <p
+            class="form__status"
+            id="form-status"
+          ></p>
+
+        </form>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+
+    <div class="container footer__inner">
+
+      <a href="#home" class="nav__logo">
+        Sadaf<span>.dev</span>
+      </a>
+
+      <p>
+        &copy;
+        <span id="year"></span>
+        Sadaf Javed. Designed &amp; built with care.
+      </p>
+
+      <div class="socials">
+
+        <a
+          href="https://www.linkedin.com/in/sadaf-javed/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+        >
+          <i class="ri-linkedin-fill"></i>
+        </a>
+
+        <a
+          href="https://github.com/Sadafhssc"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+        >
+          <i class="ri-github-fill"></i>
+        </a>
+
+        <a
+          href="mailto:sadafhssc234a@gmail.com"
+          aria-label="Email"
+        >
+          <i class="ri-mail-line"></i>
+        </a>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <!-- ==================== SCROLL UP ==================== -->
+  <button
+    class="scrollup"
+    id="scroll-up"
+    aria-label="Scroll to top"
+  >
+    <i class="ri-arrow-up-line"></i>
+  </button>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
